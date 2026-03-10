@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace TestRepeation
+namespace Practice
 {
     interface Iblock
     {
@@ -93,3 +93,4 @@ namespace TestRepeation
         }
     }
 }
+
