@@ -1,4 +1,4 @@
-﻿namespace TestRepeation
+﻿namespace Practice
 {
     internal class Program
     {
@@ -24,3 +24,4 @@
         }
     }
 }
+
